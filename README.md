@@ -1,4 +1,4 @@
-# ViralLens — Grounded "Chat With Your Documents" RAG Application
+# "Chat With Your Documents" RAG Application
 
 A production-grade, multi-tenant **Retrieval-Augmented Generation (RAG)** web application built cleanly from scratch with strict TypeScript, PostgreSQL + `pgvector`, Express, Next.js (App Router), and Google Gemini (`@google/genai`).
 
