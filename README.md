@@ -157,3 +157,6 @@ A Render blueprint is included at [render.yaml](render.yaml):
 - **Gemini Free-Tier Rate Limits**: Exponential backoff (`2s -> 4s -> 8s`) plus `gemini-3.8-flash` -> `gemini-3.5-flash` fallback absorbs transient `429`/`503` spikes; high-concurrency production workloads should move document ingestion onto a durable job queue (e.g., BullMQ / pg-boss) with SSE/WebSocket progress events.
 - **Streaming Answers & Cross-Encoder Reranking**: `POST /api/chat` currently returns structured JSON after full verification; streaming partial tokens via SSE while holding citation badges until post-generation verification completes would improve perceived latency.
 - **Automated `document_chunks` Retrieval Calibration**: Adding an evaluation harness over domain-specific PDFs will help tune `SIMILARITY_THRESHOLD` and hybrid RRF weights across varied document lengths.
+
+## LIVE URL:
+https://chat-with-documents-v2.vercel.app/
